@@ -1,0 +1,144 @@
+{
+  "card": {
+    "log_id": "scifi_v2_day",
+    "states": [
+      {
+        "state_id": 0,
+        "div": {
+          "type": "container",
+          "orientation": "vertical",
+          "width": {
+            "type": "match_parent"
+          },
+          "height": {
+            "type": "wrap_content"
+          },
+          "items": [
+            {
+              "type": "container",
+              "orientation": "horizontal",
+              "width": {
+                "type": "match_parent"
+              },
+              "height": {
+                "type": "wrap_content"
+              },
+              "items": [
+                {
+                  "type": "text",
+                  "text": "◆",
+                  "text_color": "@{jd_day_accent}",
+                  "font_size": 24,
+                  "font_size_unit": "sp",
+                  "font_weight": "medium",
+                  "width": {
+                    "type": "wrap_content",
+                    "constrained": true
+                  },
+                  "height": {
+                    "type": "wrap_content"
+                  },
+                  "font_family": "sans-serif",
+                  "text_alignment_horizontal": "left"
+                },
+                {
+                  "type": "text",
+                  "text": "@{jd_day_title}",
+                  "text_color": "@{jd_day_accent}",
+                  "font_size": 16,
+                  "font_size_unit": "sp",
+                  "font_weight": "bold",
+                  "width": {
+                    "type": "wrap_content",
+                    "constrained": true
+                  },
+                  "height": {
+                    "type": "wrap_content"
+                  },
+                  "font_family": "sans-serif",
+                  "text_alignment_horizontal": "left"
+                },
+                {
+                  "type": "text",
+                  "text": "@{jd_day_detail}",
+                  "text_color": "@{jd_local_sub}",
+                  "font_size": 12,
+                  "font_size_unit": "sp",
+                  "font_weight": "regular",
+                  "width": {
+                    "type": "wrap_content",
+                    "constrained": true
+                  },
+                  "height": {
+                    "type": "wrap_content"
+                  },
+                  "font_family": "sans-serif",
+                  "text_alignment_horizontal": "left"
+                },
+                {
+                  "type": "separator",
+                  "width": {
+                    "type": "match_parent",
+                    "weight": 1
+                  },
+                  "height": {
+                    "type": "fixed",
+                    "value": 1
+                  },
+                  "delimiter_style": {
+                    "color": "@{jd_local_line}"
+                  }
+                }
+              ],
+              "content_alignment_vertical": "center",
+              "item_spacing": 6,
+              "paddings": {
+                "left": 0,
+                "top": 11,
+                "right": 0,
+                "bottom": 11
+              },
+              "background": [
+                {
+                  "type": "solid",
+                  "color": "@{jd_background}"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "@{jd_day_empty_text}",
+              "text_color": "@{jd_local_sub}",
+              "font_size": 14,
+              "font_size_unit": "sp",
+              "font_weight": "regular",
+              "font_family": "sans-serif",
+              "width": {
+                "type": "match_parent"
+              },
+              "height": {
+                "type": "wrap_content"
+              },
+              "visibility": "@{jd_day_empty_visibility}",
+              "text_alignment_horizontal": "left",
+              "paddings": {
+                "left": 0,
+                "top": 0,
+                "right": 0,
+                "bottom": 8
+              }
+            }
+          ],
+          "actions": [
+            {
+              "log_id": "open_day",
+              "typed": {
+                "type": "custom"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

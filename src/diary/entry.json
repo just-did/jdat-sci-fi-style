@@ -1,0 +1,114 @@
+{
+  "card": {
+    "log_id": "scifi_v2_entry",
+    "states": [
+      {
+        "state_id": 0,
+        "div": {
+          "type": "container",
+          "orientation": "horizontal",
+          "width": {
+            "type": "match_parent"
+          },
+          "height": {
+            "type": "wrap_content"
+          },
+          "items": [
+            {
+              "type": "container",
+              "orientation": "vertical",
+              "width": {
+                "type": "fixed",
+                "value": 42
+              },
+              "height": {
+                "type": "wrap_content"
+              },
+              "items": [
+                {
+                  "type": "text",
+                  "text": "@{jd_entry_time}",
+                  "text_color": "@{jd_secondary}",
+                  "font_size": 13,
+                  "font_size_unit": "sp",
+                  "font_weight": "bold",
+                  "width": {
+                    "type": "match_parent"
+                  },
+                  "height": {
+                    "type": "wrap_content"
+                  },
+                  "font_family": "monospace",
+                  "text_alignment_horizontal": "left",
+                  "visibility": "@{jd_time_visibility}"
+                },
+                {
+                  "type": "text",
+                  "text": "@{jd_entry_status}",
+                  "text_color": "@{jd_status_color}",
+                  "font_size": 11,
+                  "font_size_unit": "sp",
+                  "font_weight": "regular",
+                  "width": {
+                    "type": "match_parent"
+                  },
+                  "height": {
+                    "type": "wrap_content"
+                  },
+                  "font_family": "sans-serif",
+                  "text_alignment_horizontal": "left",
+                  "visibility": "@{jd_status_visibility}"
+                }
+              ],
+              "item_spacing": 2
+            },
+            {
+              "type": "text",
+              "text": "•",
+              "text_color": "@{jd_primary}",
+              "font_size": 18,
+              "font_size_unit": "sp",
+              "font_weight": "bold",
+              "width": {
+                "type": "fixed",
+                "value": 8
+              },
+              "height": {
+                "type": "wrap_content"
+              },
+              "font_family": "sans-serif",
+              "text_alignment_horizontal": "center",
+              "visibility": "@{jd_time_visibility}"
+            },
+            {
+              "type": "text",
+              "text": "@{jd_entry_text}",
+              "text_color": "@{jd_on_background}",
+              "font_size": "@{jd_body_font_sp}",
+              "font_size_unit": "sp",
+              "font_weight": "regular",
+              "width": {
+                "type": "match_parent",
+                "weight": 1
+              },
+              "height": {
+                "type": "wrap_content"
+              },
+              "font_family": "sans-serif",
+              "text_alignment_horizontal": "left",
+              "line_height": 26
+            }
+          ],
+          "content_alignment_vertical": "top",
+          "item_spacing": 4,
+          "paddings": {
+            "left": 1,
+            "top": 6,
+            "right": 1,
+            "bottom": 14
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "card": {
+    "log_id": "scifi_v2_home",
+    "states": [
+      {
+        "state_id": 0,
+        "div": {
+          "type": "container",
+          "orientation": "vertical",
+          "width": {
+            "type": "match_parent"
+          },
+          "height": {
+            "type": "match_parent"
+          },
+          "items": [
+            {
+              "type": "custom",
+              "custom_type": "justdid.topbar",
+              "width": {
+                "type": "match_parent"
+              },
+              "height": {
+                "type": "wrap_content"
+              }
+            },
+            {
+              "type": "image",
+              "image_url": "jdtheme://local/assets/orbit-banner-light.png",
+              "width": {
+                "type": "match_parent"
+              },
+              "height": {
+                "type": "fixed",
+                "value": 43
+              },
+              "scale": "stretch",
+              "visibility": "@{jd_light_art_visibility}"
+            },
+            {
+              "type": "image",
+              "image_url": "jdtheme://local/assets/orbit-banner-dark.png",
+              "width": {
+                "type": "match_parent"
+              },
+              "height": {
+                "type": "fixed",
+                "value": 43
+              },
+              "scale": "stretch",
+              "visibility": "@{jd_dark_art_visibility}"
+            },
+            {
+              "type": "custom",
+              "custom_type": "justdid.feed",
+              "width": {
+                "type": "match_parent"
+              },
+              "height": {
+                "type": "match_parent"
+              }
+            },
+            {
+              "type": "custom",
+              "custom_type": "justdid.composer",
+              "width": {
+                "type": "match_parent"
+              },
+              "height": {
+                "type": "wrap_content"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "jd_style": {
+    "colors": {
+      "jd_local_nav0": {
+        "light": "#112530",
+        "dark": "#112530"
+      },
+      "jd_local_nav1": {
+        "light": "#293C53",
+        "dark": "#293C53"
+      },
+      "jd_local_navink": {
+        "light": "#F0F8F7",
+        "dark": "#F0F8F7"
+      },
+      "jd_local_navscan": {
+        "light": "#C4EBE5",
+        "dark": "#C4EBE5"
+      },
+      "jd_local_navconnected": {
+        "light": "#A9E9D9",
+        "dark": "#A9E9D9"
+      },
+      "jd_local_navicon": {
+        "light": "#E6F1F6",
+        "dark": "#E6F1F6"
+      },
+      "jd_local_line": {
+        "light": "#C2D1D5",
+        "dark": "#334952"
+      },
+      "jd_local_sub": {
+        "light": "#435D68",
+        "dark": "#AEC3CB"
+      },
+      "jd_local_quiet": {
+        "light": "#67818A",
+        "dark": "#90A7B2"
+      },
+      "jd_local_weak": {
+        "light": "#DAE7E6",
+        "dark": "#273B42"
+      },
+      "jd_local_composer_edge": {
+        "light": "#C2D1D5",
+        "dark": "#4C7877"
+      },
+      "jd_local_day_today_accent": {
+        "light": "#006961",
+        "dark": "#7CE5D6"
+      },
+      "jd_local_day_history_accent": {
+        "light": "#435D68",
+        "dark": "#AEC3CB"
+      },
+      "jd_local_navmid": {
+        "light": "#1F354B",
+        "dark": "#1F354B"
+      }
+    },
+    "topbar": {
+      "gradient": [
+        "@{jd_local_nav0}",
+        "@{jd_local_navmid}",
+        "@{jd_local_nav1}"
+      ],
+      "gradient_angle": 0,
+      "foreground": "@{jd_local_navink}",
+      "radius": 0,
+      "border_width": 0,
+      "padding_horizontal": 12,
+      "padding_vertical": 3,
+      "title_size": 20,
+      "title_font": "sans-serif",
+      "title_color": "@{jd_local_navink}",
+      "icon_size": 21,
+      "icon_stroke": 2,
+      "status_size": 12,
+      "scan_label": true,
+      "scan_style": "label",
+      "action_radius": 6,
+      "action_border_width": 0,
+      "scan_foreground": "@{jd_local_navscan}",
+      "connected_foreground": "@{jd_local_navconnected}",
+      "push_foreground": "@{jd_local_navicon}",
+      "calendar_foreground": "@{jd_local_navicon}",
+      "manage_foreground": "@{jd_local_navicon}",
+      "layout": "single",
+      "border_edge": "none"
+    },
+    "feed": {
+      "background": "@{jd_background}",
+      "foreground": "@{jd_on_background}",
+      "border_width": 0,
+      "radius": 0,
+      "padding_horizontal": 16,
+      "padding_vertical": 5,
+      "entry_spacing": 0,
+      "align_short_top": true,
+      "entry_rail_offset": 50,
+      "entry_rail_anchor": 14,
+      "entry_rail_color": "@{jd_local_line}",
+      "border_edge": "none",
+      "today_button_background": "@{jd_surface}",
+      "today_button_foreground": "@{jd_on_surface}",
+      "today_button_border_color": "@{jd_local_line}",
+      "today_button_radius": 8,
+      "today_button_border_width": 1,
+      "today_button_align": "end",
+      "entry_rail_end": "bottom"
+    },
+    "composer": {
+      "background": "@{jd_surface}",
+      "foreground": "@{jd_on_surface}",
+      "border_width": 1,
+      "border_color": "@{jd_local_composer_edge}",
+      "radius": 0,
+      "padding_horizontal": 16,
+      "padding_vertical": 10,
+      "input_background": "@{jd_background}",
+      "input_foreground": "@{jd_on_background}",
+      "input_border_color": "@{jd_local_line}",
+      "input_radius": 8,
+      "input_style": "outline",
+      "button_background": "@{jd_primary}",
+      "button_foreground": "@{jd_on_primary}",
+      "button_disabled_background": "@{jd_local_weak}",
+      "button_disabled_foreground": "@{jd_local_sub}",
+      "button_radius": 8,
+      "button_width": 64,
+      "button_style": "text",
+      "gap": 8,
+      "input_height": 48,
+      "leading_icon": "none",
+      "border_edge": "top"
+    }
+  }
+}
