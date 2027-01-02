@@ -106,27 +106,57 @@
               ]
             },
             {
-              "type": "text",
-              "text": "@{jd_day_empty_text}",
-              "text_color": "@{jd_local_sub}",
-              "font_size": 14,
-              "font_size_unit": "sp",
-              "font_weight": "regular",
-              "font_family": "sans-serif",
+              "type": "container",
+              "orientation": "vertical",
               "width": {
                 "type": "match_parent"
               },
               "height": {
                 "type": "wrap_content"
               },
-              "visibility": "@{jd_day_empty_visibility}",
-              "text_alignment_horizontal": "left",
               "paddings": {
-                "left": 0,
-                "top": 0,
-                "right": 0,
-                "bottom": 8
-              }
+                "left": 24
+              },
+              "items": [
+                {
+                  "type": "container",
+                  "orientation": "vertical",
+                  "width": {
+                    "type": "match_parent"
+                  },
+                  "height": {
+                    "type": "wrap_content"
+                  },
+                  "paddings": {
+                    "left": 24
+                  },
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "@{jd_day_empty_text}",
+                      "text_color": "@{jd_local_sub}",
+                      "font_size": 14,
+                      "font_size_unit": "sp",
+                      "font_weight": "regular",
+                      "font_family": "sans-serif",
+                      "width": {
+                        "type": "match_parent"
+                      },
+                      "height": {
+                        "type": "wrap_content"
+                      },
+                      "visibility": "@{jd_day_empty_visibility}",
+                      "text_alignment_horizontal": "left",
+                      "paddings": {
+                        "left": 11,
+                        "top": 0,
+                        "right": 0,
+                        "bottom": 8
+                      }
+                    }
+                  ]
+                }
+              ]
             }
           ],
           "actions": [
